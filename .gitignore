@@ -1,0 +1,20 @@
+# Ignore everything
+*
+
+# Keep these control files
+!.gitignore
+!README.md
+
+# Keep ONLY these exact notebooks (no subfolders)
+!all_services.ipynb
+!payments_all.ipynb
+!payments_electricity2.ipynb
+!payments_fin2.ipynb
+!payments_gas2.ipynb
+!payments_gov2.ipynb
+!payments_mobile_2.ipynb
+!payments_offline.ipynb
+!payments_online.ipynb
+!payments_others2.ipynb
+!payments_p2p.ipynb
+!subscriptions.ipynb
